@@ -1,0 +1,69 @@
+LEVEL 1 — Very Simple
+
+q1 Take two numbers and print their sum.
+
+q2 Take the user’s name and age, then print: "Hello <name>, you are <age> years old."
+
+q3 Take one integer and print whether it is positive, negative, or zero.
+
+q4 Take two integers and print which one is larger.
+
+q5 Take two numbers and print their product.
+
+q6 Take radius from user and print the area of a circle.
+
+q7 Take temperature in Celsius and convert it to Fahrenheit.
+
+Input marks of 3 subjects and print the average.
+
+Take a number and print whether it is even or odd.
+
+Take a character and print its ASCII value.
+
+✅ LEVEL 3 — Moderate
+
+Take a 3-digit number and print the sum of its digits.
+
+Take two numbers and swap them without using a third variable.
+
+Input salary and print final salary including 18% bonus.
+
+Input a number and print the square and cube.
+
+Input a number and check if it is divisible by both 3 and 5.
+
+✅ LEVEL 4 — Medium (Logic + Operators)
+
+Take two numbers and print the maximum using ternary operator.
+
+Input an integer and check if it is a leap year.
+
+Take side length and print area of square, rectangle, or triangle based on user choice.
+
+Input seconds from user and convert to hours, minutes, seconds.
+
+Input an amount and check if user can buy a product costing ₹250 (use comparison operators only).
+
+✅ LEVEL 5 — Hard (But Still Based on Basics)
+
+Take a 4-digit number and reverse it (no loops; only operators).
+
+Input two numbers and print the result of all arithmetic operations (+, −, ×, ÷, %).
+
+Build a tiny calculator using only if-else and arithmetic operators.
+
+Take an integer and print the next and previous numbers without using + or – (use ++ or --).
+
+Input the price and GST%, then calculate final bill amount.
+
+🚀 LEVEL 6 — Challenging (No loops, but hard logic)
+
+Take a 5-digit number and check if it is a palindrome (no loops).
+
+Take total marks out of 500 and print percentage + grade using if-else.
+
+Take a time in 24-hr format (HH MM) and convert it into 12-hour format (AM/PM).
+
+Input current age and print age after 10 years, before 5 years, and when you turn 100.
+
+Take two floating numbers and compare up to 2 decimal places.
