@@ -5,6 +5,7 @@ import java.util.Scanner;
 
 public class q2 {
     public static void main(String[] args) {
+        //taking input
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the name = ");
         String name = sc.next();
@@ -12,6 +13,7 @@ public class q2 {
         System.out.println("Enter the age = ");
         int age = sc.nextInt();
 
+        //printing message
         System.out.println("Hello "+name+",You are "+age+" Years old");
         
     }

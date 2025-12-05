@@ -1,0 +1,109 @@
+1 take an array as input from user search for a given no x and print the index of that no
+
+Take 5 numbers in an array and print them.
+
+Take an array input and print it in reverse order.
+
+Find the sum of all elements of the array.
+
+Find the average of array elements.
+
+Count how many even numbers are in the array.
+
+Count how many odd numbers are in the array.
+
+Find the largest number in the array.
+
+Find the smallest number in the array.
+
+Search a given number and print its index.
+
+Count how many times a number appears in the array.
+
+✅ LEVEL 2 — Easy
+
+Print only negative numbers from the array.
+
+Print only positive numbers from the array.
+
+Replace all negative numbers with 0.
+
+Replace all odd numbers with -1.
+
+Find the second largest number.
+
+Find the second smallest number.
+
+Print all elements at even indices.
+
+Print all elements at odd indices.
+
+Swap first and last elements of array.
+
+Copy one array into another array.
+
+✅ LEVEL 3 — Medium
+
+Check if the array is sorted (ascending).
+
+Count how many numbers are divisible by 3.
+
+Count numbers divisible by both 3 and 5.
+
+Print only prime numbers from the array.
+
+Find the product of all array elements.
+
+Reverse an array without using second array.
+
+Find the difference between max and min element.
+
+Find array element closest to zero.
+
+Check if two arrays are equal.
+
+Merge two arrays into a third array.
+
+✅ LEVEL 4 — Medium (Logic Based)
+
+Move all negative numbers to the end.
+
+Move all zeros to the end.
+
+Print frequency of each element.
+
+Find the element that appears the most times.
+
+Find the element that appears only once.
+
+Count how many pairs have sum = X.
+
+Find the first repeating element.
+
+Find the first non-repeating element.
+
+Rotate array by 1 position right.
+
+Rotate array by K positions (left).
+
+✅ LEVEL 5 — Hard (Good Logic Needed)
+
+Print all unique elements of the array.
+
+Remove duplicates from array.
+
+Find two numbers whose sum is closest to zero.
+
+Find majority element (appears > n/2 times).
+
+Move all even numbers to left and odd to right.
+
+Check if array is palindrome (same forward & backward).
+
+Find missing number from 1 to N.
+
+Find peak element (bigger than neighbors).
+
+Sort the array without using built-in functions.
+
+Separate 0s, 1s, and 2s (Dutch National Flag problem).

@@ -14,31 +14,29 @@ q6 Take radius from user and print the area of a circle.
 
 q7 Take temperature in Celsius and convert it to Fahrenheit.
 
-Input marks of 3 subjects and print the average.
+q8 Input marks of 3 subjects and print the average.
 
-Take a number and print whether it is even or odd.
+q9 Take a number and print whether it is even or odd.
 
-Take a character and print its ASCII value.
+q10 Take a character and print its ASCII value.
 
 ✅ LEVEL 3 — Moderate
 
-Take a 3-digit number and print the sum of its digits.
+q11 Take a 3-digit number and print the sum of its digits.
 
-Take two numbers and swap them without using a third variable.
+q12 Take two numbers and swap them without using a third variable.
 
-Input salary and print final salary including 18% bonus.
+q13 Input salary and print final salary including 18% bonus.
 
-Input a number and print the square and cube.
+q14 Input a number and print the square and cube.
 
-Input a number and check if it is divisible by both 3 and 5.
+q15 Input a number and check if it is divisible by both 3 and 5.
 
 ✅ LEVEL 4 — Medium (Logic + Operators)
 
-Take two numbers and print the maximum using ternary operator.
+q16 Input an integer and check if it is a leap year.
 
-Input an integer and check if it is a leap year.
-
-Take side length and print area of square, rectangle, or triangle based on user choice.
+q17 Take side length and print area of square, rectangle, or triangle based on user choice.
 
 Input seconds from user and convert to hours, minutes, seconds.
 

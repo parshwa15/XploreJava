@@ -10,11 +10,14 @@ public class q6 {
 
         // taking radius from user
         Scanner sc = new Scanner(System.in);
-        double radius = sc.nextInt();
+        System.out.println("Enter radius = ");
+        double radius = sc.nextDouble();
 
         // calculate area
         double area = pi*radius*radius;
-        
+
+        //printing area 
+        System.out.println("The area of circle = "+area);
 
         
 
