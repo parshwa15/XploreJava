@@ -1,0 +1,107 @@
+1 Create a class Student with variables name and age. Create one object and print the details.
+
+Create a class Car with fields brand and price. Assign values using the object.
+
+Make a class Circle with radius and calculate area using a method.
+
+Create a class Laptop with 3 attributes. Print them inside main().
+
+Create a class Person with a method sayHello() that prints “Hello”.
+
+Write a class Calculator with methods add(), subtract().
+
+Make a class Dog with method bark(). Create multiple objects.
+
+Create a class to store employee data: empName, empId. Print them.
+
+Create a class Rectangle with length, width and a method to find perimeter.
+
+Create a class Book with variable title. Print title using object.
+
+🔹 LEVEL 2 — Constructors, this keyword, basic behaviour
+
+Create a class Student with a parameterized constructor.
+
+Create a class Product with default constructor and print “Product Created”.
+
+Create a class City that uses this keyword to differentiate variables.
+
+Create a class Mobile that uses a constructor to set model and price.
+
+Create a class Employee with constructor overloading (2 constructors).
+
+Create a class Vehicle with a method to display details. Call it from main.
+
+Create a class BankAccount with deposit() and withdraw() methods.
+
+Create a class Time with hours and minutes, convert to seconds.
+
+Create a class Temperature that converts Celsius ↔ Fahrenheit.
+
+Create a class Movie with static variable totalMovies. Increase count when object is created.
+
+🔹 LEVEL 3 — Encapsulation, Getters, Setters, Static
+
+Create a class User with private variables and implement getters/setters.
+
+Create a class Counter that uses static variable to count number of objects created.
+
+Create a class Account with private balance and deposit/withdraw methods.
+
+Create a class Marks with method to calculate percentage from 5 subjects.
+
+Create a class Student with method displayRank() depending on marks.
+
+Create a class Bank with static interestRate and method calculateInterest().
+
+Create a class Laptop that validates price (cannot be negative).
+
+Create a class EmailValidator → method check if Gmail ID ends with “@gmail.com”.
+
+Create a class PasswordChecker → method to check password length > 8.
+
+Create a class PrimeNumber → method to check if a number is prime.
+
+🔹 LEVEL 4 — Relationship Between Classes (Object inside Object)
+
+Create a class Author and class Book. A book object contains an author object.
+
+Create a class Engine and class Car. Car has an Engine object.
+
+Create a class Address and Employee. Print employee details with address.
+
+Create a class College containing multiple Student objects in an array.
+
+Create a class Library that stores an array of Book objects and prints all.
+
+Create a class Shop with class Product. Add calculateBill() method.
+
+Create a class Bank that stores multiple BankAccount objects.
+
+Create a class Classroom with teacher and many students (objects inside objects).
+
+Create a class Train containing bogies (objects) with capacities.
+
+Create a class Hotel storing Room objects; show available rooms.
+
+🔹 LEVEL 5 — Advanced OOP (Method Overloading, Static, Real-life Models)
+
+Create a class MathOperation and overload methods: add(int,int), add(double,double).
+
+Create a class AreaCalculator that overloads area for circle, rectangle, square.
+
+Create a class BankAccount that limits max withdrawal per day.
+
+Create a class Inventory where product quantity reduces after purchase.
+
+Create a class ATM that reads PIN (simulate using method argument).
+
+Create a class FlightTicket that auto-generates a unique ticket number using static.
+
+Create a class Wallet with transferMoney(Wallet to, amount).
+
+Create a class Order with calculateGST() and calculateDiscount() methods.
+
+Create a class GamePlayer with methods run(), jump(), score(). Track total score.
+
+Create a class RideBooking (like Ola/Uber) → calculate fare using distance & type of car.

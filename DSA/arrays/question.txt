@@ -1,24 +1,30 @@
 1 take an array as input from user search for a given no x and print the index of that no
 
-Take 5 numbers in an array and print them.
+2 Take 5 numbers in an array and print them.
 
-Take an array input and print it in reverse order.
+3 Take an array input and print it in reverse order.
 
-Find the sum of all elements of the array.
+4 Find the sum of all elements of the array.
 
-Find the average of array elements.
+5 Find the average of array elements.
 
-Count how many even numbers are in the array.
+6 Count how many even numbers are in the array.
 
-Count how many odd numbers are in the array.
-
-Find the largest number in the array.
+7 Count how many odd numbers are in the array.
+ 
+8 Find the largest number in the array.
 
 Find the smallest number in the array.
 
 Search a given number and print its index.
 
 Count how many times a number appears in the array.
+
+Write a Java program to reverse an array in place.
+Input: arr = [1, 2, 3, 4, 5]
+Output: [5, 4, 3, 2, 1]
+Hint: Use a loop to swap elements from start and end.
+
 
 ✅ LEVEL 2 — Easy
 
@@ -107,3 +113,4 @@ Find peak element (bigger than neighbors).
 Sort the array without using built-in functions.
 
 Separate 0s, 1s, and 2s (Dutch National Flag problem).
+

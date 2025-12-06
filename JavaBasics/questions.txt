@@ -38,30 +38,120 @@ q16 Input an integer and check if it is a leap year.
 
 q17 Take side length and print area of square, rectangle, or triangle based on user choice.
 
-Input seconds from user and convert to hours, minutes, seconds.
+q18 Input seconds from user and convert to hours, minutes, seconds.
 
-Input an amount and check if user can buy a product costing ₹250 (use comparison operators only).
+q19 Input an amount and check if user can buy a product costing ₹250 (use comparison operators only).
 
 ✅ LEVEL 5 — Hard (But Still Based on Basics)
 
-Take a 4-digit number and reverse it (no loops; only operators).
+q20 Take a 4-digit number and reverse it (no loops; only operators).
 
-Input two numbers and print the result of all arithmetic operations (+, −, ×, ÷, %).
+q21 Input two numbers and print the result of all arithmetic operations (+, −, ×, ÷, %).
 
-Build a tiny calculator using only if-else and arithmetic operators.
+q22 Build a tiny calculator using only if-else and arithmetic operators.
 
-Take an integer and print the next and previous numbers without using + or – (use ++ or --).
+q23 Take an integer and print the next and previous numbers without using + or – (use ++ or --).
 
-Input the price and GST%, then calculate final bill amount.
+q24 Input the price and GST%, then calculate final bill amount.
 
 🚀 LEVEL 6 — Challenging (No loops, but hard logic)
 
-Take a 5-digit number and check if it is a palindrome (no loops).
+q25 Take a 5-digit number and check if it is a palindrome (no loops).
 
-Take total marks out of 500 and print percentage + grade using if-else.
+q26 Take total marks out of 500 and print percentage + grade using if-else.
 
-Take a time in 24-hr format (HH MM) and convert it into 12-hour format (AM/PM).
+q27 Take a time in 24-hr format (HH MM) and convert it into 12-hour format (AM/PM).
 
-Input current age and print age after 10 years, before 5 years, and when you turn 100.
+q28 Input current age and print age after 10 years, before 5 years, and when you turn 100.
 
-Take two floating numbers and compare up to 2 decimal places.
+q29 Take two floating numbers and compare up to 2 decimal places.
+
+
+For Loop Pattern Questions
+•	Print a right-angled triangle of stars:
+*
+**
+***
+****
+*****
+ 
+Print an inverted right-angled triangle of stars:
+*****
+****
+***
+**
+*
+ 
+•	Print a pyramid of stars:
+ 
+ 
+•	Print a hollow square:
+ 
+ 
+•	Print a Floyd’s Triangle of numbers:
+1
+2 3
+4 5 6
+7 8 9 10
+ 
+
+While Loop Pattern Questions
+•	Print a square of stars:
+****
+****
+****
+****
+ 
+•	Print a right-aligned triangle:
+   *
+   **
+  ***
+ ****
+*****
+ 
+•	Print an inverted pyramid:
+*********
+ *******
+  *****
+   ***
+    *
+ 
+•	Print a number pattern:
+1
+12
+123
+1234
+12345
+ 
+•	Print a checkerboard pattern (5x5):
+ 
+ 
+
+Do-While Loop Pattern Questions
+•	Print a line of stars repeated N times:
+*****
+*****
+*****
+ 
+•	Print numbers in reverse triangle:
+12345
+1234
+123
+12
+1
+ 
+•	Print a diamond pattern:
+ 
+ 
+•	Print an increasing alphabet pattern:
+A
+A B
+A B C
+A B C D
+ 
+•	Print an hourglass pattern:
+ 
+ 
+
+Would you like me to also provide solutions in Java code for each of these patterns, or keep it as just practice questions?
+
