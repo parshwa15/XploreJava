@@ -1,36 +1,36 @@
 1 Create a class Student with variables name and age. Create one object and print the details.
 
-Create a class Car with fields brand and price. Assign values using the object.
+2 Create a class Car with fields brand and price. Assign values using the object.
 
-Make a class Circle with radius and calculate area using a method.
+3 Make a class Circle with radius and calculate area using a method.
 
-Create a class Laptop with 3 attributes. Print them inside main().
+4 Create a class Laptop with 3 attributes. Print them inside main().
 
-Create a class Person with a method sayHello() that prints “Hello”.
+5 Create a class Person with a method sayHello() that prints “Hello”.
 
-Write a class Calculator with methods add(), subtract().
+6 Write a class Calculator with methods add(), subtract().
 
-Make a class Dog with method bark(). Create multiple objects.
+7 Make a class Dog with method bark(). Create multiple objects.
 
-Create a class to store employee data: empName, empId. Print them.
+8 Create a class to store employee data: empName, empId. Print them.
 
-Create a class Rectangle with length, width and a method to find perimeter.
+9 Create a class Rectangle with length, width and a method to find perimeter.
 
-Create a class Book with variable title. Print title using object.
+10 Create a class Book with variable title. Print title using object.
 
 🔹 LEVEL 2 — Constructors, this keyword, basic behaviour
 
-Create a class Student with a parameterized constructor.
+11 Create a class Student with a parameterized constructor.
 
-Create a class Product with default constructor and print “Product Created”.
+12 Create a class Product with default constructor and print “Product Created”.
 
-Create a class City that uses this keyword to differentiate variables.
+13 Create a class City that uses this keyword to differentiate variables.
 
-Create a class Mobile that uses a constructor to set model and price.
+14 Create a class Mobile that uses a constructor to set model and price.
 
-Create a class Employee with constructor overloading (2 constructors).
+15 Create a class Employee with constructor overloading (2 constructors).
 
-Create a class Vehicle with a method to display details. Call it from main.
+16 Create a class Vehicle with a method to display details. Call it from main.
 
 Create a class BankAccount with deposit() and withdraw() methods.
 

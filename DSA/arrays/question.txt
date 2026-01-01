@@ -14,13 +14,13 @@
  
 8 Find the largest number in the array.
 
-Find the smallest number in the array.
+9 Find the smallest number in the array.
 
-Search a given number and print its index.
+10 Search a given number and print its index.
 
-Count how many times a number appears in the array.
+11 Count how many times a number appears in the array.
 
-Write a Java program to reverse an array in place.
+12 Write a Java program to reverse an array in place.
 Input: arr = [1, 2, 3, 4, 5]
 Output: [5, 4, 3, 2, 1]
 Hint: Use a loop to swap elements from start and end.
@@ -28,51 +28,56 @@ Hint: Use a loop to swap elements from start and end.
 
 ✅ LEVEL 2 — Easy
 
-Print only negative numbers from the array.
+13 Print only negative numbers from the array.
 
-Print only positive numbers from the array.
+14 Print only positive numbers from the array.
 
-Replace all negative numbers with 0.
+15 Replace all negative numbers with 0.
 
-Replace all odd numbers with -1.
+16 Replace all odd numbers with -1.
 
-Find the second largest number.
+17 Find the second largest number.
 
-Find the second smallest number.
+18 Find the second smallest number.
 
-Print all elements at even indices.
+19 Print all elements at even indices.
 
-Print all elements at odd indices.
+20 Print all elements at odd indices.
 
-Swap first and last elements of array.
+21 Swap first and last elements of array.
 
-Copy one array into another array.
+22 Copy one array into another array.
+
 
 ✅ LEVEL 3 — Medium
 
-Check if the array is sorted (ascending).
+23 Check if the array is sorted (ascending).
 
-Count how many numbers are divisible by 3.
+24 Count how many numbers are divisible by 3.
 
-Count numbers divisible by both 3 and 5.
+25 Count numbers divisible by both 3 and 5.
 
-Print only prime numbers from the array.
+26 Print only prime numbers from the array.
 
 Find the product of all array elements.
 
-Reverse an array without using second array.
+28 Reverse an array without using second array.
 
-Find the difference between max and min element.
+29 Find the difference between max and min element.
 
-Find array element closest to zero.
+30 Find array element closest to zero.
 
-Check if two arrays are equal.
+31 add element at begining of array
 
-Merge two arrays into a third array.
+32 Check if two arrays are equal.
+
+33 Merge two arrays into a third array.
+
+34 add element at end of array list
 
 ✅ LEVEL 4 — Medium (Logic Based)
 
-Move all negative numbers to the end.
+35 Move all negative numbers to the end.
 
 Move all zeros to the end.
 
